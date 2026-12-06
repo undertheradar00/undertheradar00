@@ -10,9 +10,9 @@ An AI agent is a service account with more freedom. It raises the same four ques
 
 **Now** — IT Operations Specialist, Ascend Technologies (Conway, AR)
 
-**Focus** — Entra ID / M365 identity · least privilege and access auditing · local AI with real guardrails
+**Focus** — Entra ID / M365 identity · least privilege and access auditing · identity lifecycle and authentication hardening · local AI with real guardrails
 
-**Credentials** — B.S. Cybersecurity, University of Central Arkansas (2025) · CyberArk Defender – PAM (2025) · SC-300 in progress
+**Credentials** — B.S. Cybersecurity, University of Central Arkansas (2025) · CyberArk Defender – PAM (2025) · Security+ & SC-300 in progress
 
 ---
 
