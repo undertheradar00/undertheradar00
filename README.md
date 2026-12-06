@@ -1,16 +1,35 @@
-## Hi there 👋
+## TR — Arlon Jenkins II
 
-<!--
-**undertheradar00/undertheradar00** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Identity and access for the operational layer, including the non-human kind.**
 
-Here are some ideas to get you started:
+I work in IT operations and I'm building toward the governance layer that AI-enabled business operations are going to need: who an agent is, what it's allowed to touch, what it actually did, and what stops it when it goes off-script.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+An AI agent is a service account with more freedom. It raises the same four questions as any identity — who is it, what can it reach, what did it do, what stops it — and they get much harder to answer when the thing acts on its own schedule. That's the seat I'm building toward.
+
+---
+
+**Now** — IT Operations Specialist, Ascend Technologies (Conway, AR)
+
+**Focus** — Entra ID / M365 identity · least privilege and access auditing · local AI with real guardrails
+
+**Credentials** — B.S. Cybersecurity, University of Central Arkansas (2025) · CyberArk Defender – PAM (2025) · SC-300 in progress
+
+---
+
+### Where the work is
+
+**[Ops-Lab](https://github.com/undertheradar00/Ops-Lab)** — the lab I actually run. Agent identity, allow-lists, approval tiers, and an audit trail the agent can't write to. Built on my own hardware against a fictional business, so no client data is ever involved.
+
+**account-state-check** *(private pending employer sign-off)* — read-only PowerShell for account state: enabled/disabled, lockout, password expiry, group membership, last logon. Built to cut the first five minutes off ticket triage. Happy to walk through it.
+
+---
+
+### How I think about it
+
+Most automation work stops at *execute*. The two steps that decide whether a business can trust the system are **authorize** — a human approved it, and there's a record — and **validate** — the outcome actually happened, not just that the call returned 200.
+
+If an action isn't logged somewhere the agent can't write to, it didn't happen.
+
+---
+
+Little Rock, AR
