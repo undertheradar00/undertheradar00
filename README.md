@@ -18,7 +18,10 @@ An AI agent is a service account with more freedom. It raises the same four ques
 
 ### Where the work is
 
-**[Ops-Lab](https://github.com/undertheradar00/Ops-Lab)** — the lab I actually run. Agent identity, allow-lists, approval tiers, and an audit trail the agent can't write to. Built on my own hardware against a fictional business, so no client data is ever involved.
+**[Ops-Lab](https://github.com/undertheradar00/Ops-Lab)** — the lab I actually run. Agent identity, allow-lists, approval tiers, and an audit trail the agent can't write to. Built on my own hardware against a fictional business, so no client data is ever involved. Start with:
+- [Read-only audit of my own homelab](https://github.com/undertheradar00/Ops-Lab/blob/main/writeups/2026-11-homelab-security-audit.md): what I found, what I fixed, what I accepted on purpose
+- [Postmortem: a 31-hour outage from one storage host](https://github.com/undertheradar00/Ops-Lab/blob/main/writeups/2026-11-storage-outage-postmortem.md)
+- [Where my lab meets its own access model, and where it doesn't yet](https://github.com/undertheradar00/Ops-Lab/blob/main/homelab-access-model.md#where-the-lab-actually-stands)
 
 **account-state-check** *(private pending employer sign-off)* — read-only PowerShell for account state: enabled/disabled, lockout, password expiry, group membership, last logon. Built to cut the first five minutes off ticket triage. Happy to walk through it.
 
